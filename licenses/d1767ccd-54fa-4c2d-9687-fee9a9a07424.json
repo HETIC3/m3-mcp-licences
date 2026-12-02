@@ -1,0 +1,11 @@
+{
+  "license": {
+    "id": "d1767ccd-54fa-4c2d-9687-fee9a9a07424",
+    "customer": "CLIENT-001",
+    "tenant": "CONVERGENCEST3H_DEM",
+    "issuedAt": "2026-12-02T10:54:36.659Z",
+    "validUntil": "2026-12-10",
+    "graceDays": 5
+  },
+  "signature": "zMKeMM6ns8wvkLSUseB/289mXnIn+83+VsUmbac7eh/sYc+lmU9jPXnMb4R7Zgf4YSoNQ8bDj18AFxBcZo17DQ=="
+}
