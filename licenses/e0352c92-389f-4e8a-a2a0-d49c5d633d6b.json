@@ -1,0 +1,10 @@
+{
+  "license": {
+    "id": "e0352c92-389f-4e8a-a2a0-d49c5d633d6b",
+    "customer": "DEMO-INTERNE",
+    "issuedAt": "2026-12-03T17:54:01.767Z",
+    "validUntil": "2027-12-31",
+    "graceDays": 5
+  },
+  "signature": "fxb4LG9lconIDkyRGzjQb9gEC9fxk1Tx4WYANigOU4s0BicwvO53S5NSz841Xr8NbRQAs9OB7UQP+P4hjdzgCQ=="
+}
